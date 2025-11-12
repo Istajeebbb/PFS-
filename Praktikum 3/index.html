@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas Praktikum 3 - Interaksi DOM</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <h1>Tugas Praktikum 3 PFS</h1>
+        <p class="lead">Mata Kuliah Pemrograman Full Stack</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2 class="judul" id="judul-biodata">Biodata Mahasiswa</h2>
+            <p><strong>NIM:</strong> <span id="NIM">2411501049</span></p>
+            <p><strong>Nama:</strong> <span id="Nama">Muhamad Istajib</span></p>
+            <p><strong>Program Studi:</strong> <span class="Prodi">Teknologi Informasi</span></p>
+            <p><strong>Fakultas:</strong> <span class="Fakultas">Sains dan Teknologi</span></p>
+            <hr>
+            
+            <h3 class="judul">Form Input</h3>
+            <input type="text" name="inputNama" value="Belajar HTML dan CSS" class="input-teks" />
+            <br><br>
+
+            <h3 class="judul">Aksi DOM</h3>
+            <div id="tombol-container">
+                <button onclick="ubahWarnaJudul()">Ubah Warna Judul</button>
+                <button onclick="tampilkanPesanBaru()">Tampilkan Pesan Baru </button>
+                <button onclick="ubahNamaElemenTag()">Ubah Warna Elemen </button>
+                <button onclick="ubahNilaiInputNama()">Ubah Nilai Input </button>
+                <button onclick="ubahSemuaElemenSekaligus()">Ubah Semua Elemen </button>
+            </div>
+            
+            <div id="pesan-baru-container">
+                <p class="pesan-aksi">Praktikum 1</p>
+                <p class="pesan-aksi">Praktikum 2</p>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 - Praktikum Pemrograman Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

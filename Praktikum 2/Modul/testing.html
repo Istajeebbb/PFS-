@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Penerapan Properti CSS</title>
+    <style>
+        /* CSS Internal untuk Teks Utama dan Kotak */
+
+        /* Gaya untuk Kontainer Utama */
+        .kotak-konten {
+            /* Warna dan Batas */
+            border: 3px solid #007bff; /* Garis batas tebal 3px, solid, warna biru */
+            
+            /* Spasi di Dalam (Padding) */
+            padding: 20px; /* Jarak 20px antara konten dengan batas */
+            
+            /* Spasi di Luar (Margin) */
+            margin: 30px auto; /* Jarak 30px dari atas/bawah, dan auto untuk tengah secara horizontal */
+            
+            /* Lebar Kotak */
+            width: 70%; /* Lebar kotak 70% dari layar */
+            
+            /* Warna Latar Belakang */
+            background-color: #f8f9fa; /* Warna latar belakang abu-abu muda */
+            
+            /* Font Dasar */
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        /* Gaya untuk Judul */
+        h1 {
+            /* Warna Teks */
+            color: #28a745; /* Warna teks hijau */
+            
+            /* Ukuran Font */
+            font-size: 2.5em; /* Ukuran font 2.5 kali lipat dari ukuran font dasar */
+            
+            /* Batas Bawah */
+            border-bottom: 2px dashed #28a745; /* Garis bawah putus-putus */
+            
+            /* Spasi Bawah */
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        /* Gaya untuk Paragraf */
+        p {
+            /* Ukuran Font */
+            font-size: 1.1em;
+            
+            /* Spasi Atas/Bawah */
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kotak-konten">
+        
+        <h1>Selamat Datang di Contoh CSS Sederhana</h1>
+
+        <p>
+            Ini adalah paragraf contoh. Semua gaya visual pada halaman ini
+            dibuat menggunakan properti CSS. Kami menerapkan **font-family: Arial**
+            dan **font-size: 16px** di kontainer utama.
+        </p>
+
+        <p style="color: #dc3545; font-family: 'Courier New', monospace; font-size: 1.2em;">
+            Paragraf ini menggunakan **Inline Style** untuk menerapkan 
+            warna teks merah (*color: #dc3545*), font Monospace, dan ukuran yang sedikit lebih besar.
+        </p>
+
+        <p>
+            Kotak ini secara keseluruhan dikelilingi oleh **border** biru solid,
+            memiliki **padding** 20px di dalamnya, dan diatur di tengah halaman
+            menggunakan properti **margin** otomatis.
+        </p>
+
+    </div>
+
+</body>
+</html>

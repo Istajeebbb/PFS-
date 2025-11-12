@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Mahasiswa (Tugas jQuery)</title>
+    
+    <script src="jquery-3.7.1.min.js"></script>
+    
+    <script src="script.js" defer></script>
+    
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        #bio {
+            text-align: left;
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .button-group button {
+            margin: 5px;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        .button-group button:hover {
+            background-color: #0056b3;
+        }
+        #info-tambahan {
+            background-color: #e9ecef;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 8px;
+            /* Awalnya disembunyikan untuk di-toggle */
+            display: none; 
+        }
+        .highlight {
+            color: orange;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1 id="judul-profil">Profil Mahasiswa</h1>
+    
+    <div id="bio">
+        <p><strong>Nama:</strong> <span id="nama">Ajib Budiman</span></p>
+        <p><strong>NIM:</strong> <span id="nim">12345678</span></p>
+        <p><strong>Jurusan:</strong> <span id="jurusan">Teknik Informatika</span></p>
+    </div>
+
+    <div class="button-group">
+        <button id="ubah-nama">Ubah Nama (text())</button> 
+        <button id="sorot-nim">Sorot NIM (css())</button>
+        <button id="tampilkan-info">Toggle Info Tambahan (toggle())</button>
+        <button id="animasi-judul">Efek Animasikan (animate())</button>
+        <button id="ganti-html">Ganti Jurusan (html())</button>
+    </div>
+
+    <div id="info-tambahan">
+        <h2>Informasi Tambahan</h2>
+        <p id="hobi-status">Hobi: Membaca dan Ngoding.</p>
+        <input type="text" id="input-status" placeholder="Masukkan status/quote">
+    </div>
+    
+    <p id="status-display" style="margin-top: 20px; padding: 10px; border: 1px dashed #ccc;">Arahkan kursor ke sini (hover)</p>
+</div>
+
+</body>
+</html>

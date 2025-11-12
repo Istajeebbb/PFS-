@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,700;1,400;1,500;1,600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.4s ease;
+}
+
+body {
+  color: #ededed;
+  background: url("home.png") no-repeat center/cover;
+  transition: background 0.8s ease, color 0.6s ease;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 10%;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 25px;
+  color: #ededed;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar a {
+  font-size: 18px;
+  color: #ededed;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #00abf0;
+}
+
+.home {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+.home.fade-out {
+  opacity: 0;
+}
+
+.home-content {
+  max-width: 600px;
+}
+
+.home-content h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.home-content h3 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #00abf0;
+}
+
+.home-content p {
+  font-size: 16px;
+  margin: 20px 0 40px;
+}
+
+.btn-box {
+  display: flex;
+  justify-content: space-between;
+  width: 345px;
+  height: 50px;
+}
+
+.btn-box a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  height: 100%;
+  background: #00abf0;
+  border: 2px solid #00abf0;
+  border-radius: 8px;
+  font-size: 19px;
+  color: #081b29;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.4s;
+}
+
+.btn-box a:nth-child(2) {
+  background: transparent;
+  color: #00abf0;
+}
+
+.btn-box a:hover {
+  background: transparent;
+  color: #00abf0;
+}
+
+.btn-box a:nth-child(2):hover {
+  background: #00abf0;
+  color: #081b29;
+}
+
+.home-sci {
+  position: absolute;
+  bottom: 40px;
+  width: 170px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.home-sci a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 2px solid #00abf0;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #00abf0;
+  text-decoration: none;
+  transition: 0.5s;
+}
+
+.home-sci a:hover {
+  background: #00abf0;
+  color: #081b29;
+}
+
+/* Tombol Light/Dark Mode */
+.mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: rgba(0, 171, 240, 0.2);
+  border: 2px solid #00abf0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #ededed;
+  transition: background 0.4s ease, color 0.4s ease, transform 0.2s;
+}
+
+.mode-toggle:hover {
+  background: #00abf0;
+  color: #081b29;
+  transform: scale(1.05);
+}
+
+/* === MODE TERANG === */
+body.light-mode {
+  background: url("home1.png") no-repeat center/cover;
+  color: #081b29;
+}
+
+body.light-mode .logo,
+body.light-mode .navbar a,
+body.light-mode .mode-toggle {
+  color: #081b29;
+}
+
+body.light-mode .mode-toggle {
+  background: rgba(8, 27, 41, 0.1);
+  border: 2px solid #081b29;
+}
+
+body.light-mode .navbar a:hover,
+body.light-mode .navbar a.active {
+  color: #00abf0;
+}
+
+body.light-mode .btn-box a {
+  background: #081b29;
+  color: #ffffff;
+  border: 2px solid #081b29;
+}
+
+body.light-mode .btn-box a:nth-child(2) {
+  background: transparent;
+  color: #081b29;
+  border: 2px solid #081b29;
+}
+
+body.light-mode .btn-box a:hover {
+  background: transparent;
+  color: #081b29;
+}
+
+body.light-mode .btn-box a:nth-child(2):hover {
+  background: #081b29;
+  color: #ffffff;
+}
+
+body.light-mode .home-sci a {
+  border: 2px solid #081b29;
+  color: #081b29;
+}
+
+body.light-mode .home-sci a:hover {
+  background: #081b29;
+  color: #ffffff;
+}
